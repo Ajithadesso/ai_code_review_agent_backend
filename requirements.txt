@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+redis
+rq
+GitPython
+openai>=1.0.0
+requests
